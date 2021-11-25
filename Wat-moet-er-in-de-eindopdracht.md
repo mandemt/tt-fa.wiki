@@ -1,9 +1,9 @@
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] git
+- [ ] npm 
+- [ ] 0 errors
+- [ ] data aflezen
+- [ ] data aanpassen
+- [ ] Nette code
 - [ ]
 - [ ]
 - [ ]
