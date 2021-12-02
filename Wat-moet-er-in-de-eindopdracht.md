@@ -1,10 +1,7 @@
-- [ ] git
-- [ ] npm 
-- [ ] 0 errors
-- [ ] data aflezen
-- [ ] data aanpassen
-- [ ] Nette code
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [x] git
+- [x] npm 
+- [x] 0 errors
+- [x] data aflezen
+- [x] data aanpassen
+- [x] Nette code
+- [x] deployed
