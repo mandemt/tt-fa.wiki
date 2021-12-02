@@ -21,6 +21,7 @@ Dag 4:
 Dag 5: 
 
 - D3 grafiek is deels gelukt, de code moest wat worden aangepast en nu werkt het alleen als ik het script reload, maar zodra de pagina refresht werkt het al niet meer.
+- Wiki uitgebreid
 
 Dag 6: 
 - Met een button de grafiek laten aanmaken ipv constant het script reloaden
@@ -40,4 +41,6 @@ Dag 9:
 - Routing toegevoegd als navbar 
 
 Dag 10:
-- 
+-  Deployen eindelijk goed gelukt voor heroku en de API data werkt plotseling niet meer, en snap niet hoe dat komt maar de code is er en het heeft gewerkt.
+- Wiki bijgewerkt met extra onderwerpen, en readme.md is af 
+- plaatjes voor wiki
