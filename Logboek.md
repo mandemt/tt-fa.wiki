@@ -25,13 +25,19 @@ Dag 5:
 Dag 6: 
 - Met een button de grafiek laten aanmaken ipv constant het script reloaden
 - Beginnen met code verbeteren
-
+- CSS
 Dag 7:
 
 - Feedback op grafiek van vorige opdracht was dat de code niet netjes en vooral niet compact was, dit proberen op te lossen met modules wat niet goed werkte, omdat er constant een array meegestuurd moet worden.
+-  API data in react app gezet, en in plaats van de schilder informatie de kleuren van een schilder in console gekregen
 
 Dag 8:
 - Hele dag bezig geweest met modules in het oude project om in ieder geval de code goed te krijgen en werkend binnen dat project. Nog steeds niet gelukt met modules, wel met functies die worden opgeroepen uit een onChange en dan later worden toegelicht.
-
+- API data voedt nu de blokken met de hex code uit de api data facets[6] bevat namelijk een array met de kleuren.
 Dag 9:
-- Modules opgegeven.
+- Modules opgegeven. Ik zal dit in mijn vrije tijd opnieuw proberen door mij er meer in te verdiepen, echter gaat deze opdracht om een react aplicatie dus zal ik verder gaan met het renderen van deze data als bar chart.
+- Eigen icoon toegevoegd, app deployed op heroku
+- Routing toegevoegd als navbar 
+
+Dag 10:
+- 
