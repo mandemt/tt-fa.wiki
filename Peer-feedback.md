@@ -14,4 +14,6 @@ Omdat mijn project met veel moeite voortgang maakte, heb ik feedback gekregen op
 - mooie grafiek
 - gebruik is nog onduidelijk
 
+### Toepassing door mij
+
 Ik heb hierna meteen functienamen duidelijker gemaakt zoals bijvoorbeeld `createChart` en `request` als functienamen en heb geprobeerd om modules te gebruiken, helaas is dat nog erg lastig omdat in sommige functies heel lang data wordt verder gestuurd en niet constant meegegeven kan worden. Ik heb geprobeerd de UI te verbeteren met CSS om de app meer te laten spreken en minder handmatig te hoeven doen.
